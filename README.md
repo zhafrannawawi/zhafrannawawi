@@ -1,44 +1,37 @@
-<h1 align="center">Hi 👋, I'm Zhafran An-Nawawi</h1>
-<h3 align="center">Web Developer | Software Engineer | Machine Learning Engineer</h3>
+<div align="center">
+
+<img src="./assets/wrapped.svg" alt="Zhafran An-Nawawi — GitHub Wrapped 2026" width="100%"/>
+
+<br/>
+
+<a href="https://github.com/zhafrannawawi">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=D4FF3A&center=true&vCenter=true&width=720&lines=Web+Developer;Software+Engineer;Machine+Learning+Engineer;Backend+Developer+%40+PT.+Inforsys+Indonesia" alt="Typing SVG" />
+</a>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/zhafran-an-nawawi-3ba246327/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.instagram.com/zhafrannawawi/"><img src="https://img.shields.io/badge/Instagram-FF4FB8?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+
+</div>
 
 ---
 
 ### 👨‍💻 About Me
-- 🌐 Backend Developer at **PT.Inforsys Indonesia**
+- 🌐 Backend Developer at **PT. Inforsys Indonesia**
 - 🚀 Passionate about building impactful and meaningful software
 
----
-
-### 🔗 Connect with Me
-<p align="left">
-  <a href="https://www.linkedin.com/in/zhafran-an-nawawi-3ba246327/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  
-  <a href="https://www.instagram.com/zhafrannawawi/" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"/>
-</a>
-
-</p>
-
-
----
-
-### 📊 GitHub Statistics
-<p align="left">
-  <a href="https://github.com/zhafrannawawi">
-    <img height="180em"
-         src="https://github-readme-stats-eight-theta.vercel.app/api?username=zhafrannawawi&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  </a>
-</p>
-
----
-
 ### 🛠️ Tech Stack (Growing)
-- HTML, CSS, JavaScript  
-- Web Development Fundamentals  
-- Android & iOS Ecosystem (Conceptual & Quality Review)
+<img src="https://img.shields.io/badge/HTML5-D4FF3A?style=for-the-badge&logo=html5&logoColor=black"/>
+<img src="https://img.shields.io/badge/CSS3-FF4FB8?style=for-the-badge&logo=css3&logoColor=black"/>
+<img src="https://img.shields.io/badge/JavaScript-C7B5FF?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Android-FF6B1A?style=for-the-badge&logo=android&logoColor=black"/>
+<img src="https://img.shields.io/badge/iOS-2F3BFF?style=for-the-badge&logo=apple&logoColor=white"/>
 
----
+<div align="center">
 
-> *"Code is not just about logic, but about impact."*
+<br/>
+
+*"Code is not just about logic, but about impact."*
+
+</div>
